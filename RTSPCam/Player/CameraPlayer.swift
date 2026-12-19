@@ -181,7 +181,7 @@ final class CameraPlayer: NSObject, ObservableObject {
                 return
             }
             scheduleRetry("连接失败，请检查地址、端口与账号密码")
-        case .ended, .stopped, .stopping:
+        case .ended, .stopped:
             guard wantsPlayback else {
                 startedAt = nil
                 phase = .idle
